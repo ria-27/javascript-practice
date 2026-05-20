@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booleans</title>
+</head>
+<body>
+    <script>
+        //creating boolean
+        true
+        false
+
+        console.log(typeof true);
+        console.log(typeof 'true');
+
+        console.log(3 < 5);
+
+        console.log(3 == '3.00');
+        console.log(3 === '3.00');
+
+        console.log(3 > 4-5);
+
+        if (true) {
+            console.log('true');
+        }
+        else {
+            console.log('false');
+        }
+
+        if (15 >= 16) {   // input doesnt hv to be a boolean value, it should just result in a boolean value
+            console.log('you can drive');
+        } else if(15>=14){
+            console.log('almost there');
+        }
+        else {    // else is optional
+            console.log('you can not drive');
+        } 
+
+        const age=15;
+        if (age >= 16) {   // input doesnt hv to be a boolean value, it should just result in a boolean value
+            console.log('you can drive');
+        } else if(age>=14){
+            console.log('almost there');
+        }
+        else {    // else is optional
+            console.log('you can not drive');
+        }
+        
+        // truthy and falsy values
+        if(5){
+            console.log('truthy');
+        }
+        const cartQuantity=5;
+        if(cartQuantity){
+            console.log('cart has products');
+        }
+
+        console.log(!0);
+
+        //ternary operator  ... can be saved in a variable
+        const result =true? 'truthy':'falsy'
+        console.log(result);
+
+        //guard operator - if first value false, wont even run code for second value
+        const message = false && console.log('hello');
+        console.log(message);
+
+        //default operator - or operator wont check second op if first is true bc it will be true anyway
+        const currency = 'EUR' || 'USD';
+        console.log(currency);
+
+        const curr = undefined || 'USD';
+        console.log(curr);
+        // so this or operator can be used to show default value
+    </script>
+</body>
+</html>
