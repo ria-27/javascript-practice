@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Functions</title>
+</head>
+<body>
+    <script>
+        // to reuse code
+        function f1(){
+            console.log('hello');
+            console.log(2+2);
+        }
+        f1();
+        f1();
+
+        //parameters
+        function calculateTax(cost, taxPercent = 0.1){
+            console.log(cost*taxPercent);
+        }
+        calculateTax(2000,0.1);
+        calculateTax(1000);  // default value given in parameter
+    </script>
+</body>
+</html>
